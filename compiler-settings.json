@@ -1,0 +1,24 @@
+{
+  "contractName": "IGCardSettlementRegistry",
+  "chainId": 8453,
+  "network": "Coinbase Base Mainnet",
+  "address": "0x737583c7938eD27Af269Cb0d988b41c76171ef15",
+  "deploymentBlock": 75091971,
+  "deploymentTxHash": "0x063c98b1a9475419f0baf72363b6942c3a8fab9a36a53b65a4fecd26624d76a9",
+  "attesterAddress": "0x13E289b0f02F3E707fd3223Cb37e64963bF29b50",
+  "compilerVersion": "0.8.26+commit.8a97fa7a",
+  "evmVersion": "paris",
+  "optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "sourcify": {
+    "matchId": "63722895",
+    "match": "match",
+    "creationMatch": "match",
+    "runtimeMatch": "match",
+    "verifiedAt": "2026-12-25",
+    "apiEndpoint": "https://sourcify.dev/server/v2/contract/8453/0x737583c7938eD27Af269Cb0d988b41c76171ef15?fields=all"
+  },
+  "sourceSha256": "00882c473d942949a7b02cab5f7a3f98dda6b56f78568482b1904eaec77dd3be"
+}

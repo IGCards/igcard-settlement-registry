@@ -1,0 +1,16 @@
+{
+  "name": "@igcards/settlement-registry",
+  "version": "1.0.0",
+  "description": "IG Card Nigeria \u2014 Open-Source Gift Card Settlement Registry on Coinbase Base Mainnet (Chain ID 8453 \u00b7 Sourcify Match ID #63722895)",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "verify:live": "node scripts/verify-onchain.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IGCards/igcard-settlement-registry.git"
+  },
+  "homepage": "https://igcards.ng/verification",
+  "license": "Apache-2.0"
+}
